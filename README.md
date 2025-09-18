@@ -1,2 +1,12 @@
-# Human-DAS
-Entreprise individuelle de prestation de services et de commerce général. Action et Social Development Services (Human-DAS,) est une entreprise individuelle de consultation, basée sur les études/recherches, prestations de services et commerce général.
+---
+title: my-enterprise-website
+emoji: 🐳
+colorFrom: yellow
+colorTo: yellow
+sdk: static
+pinned: false
+tags:
+  - deepsite
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference

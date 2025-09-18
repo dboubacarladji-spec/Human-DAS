@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human-DAS | Action Humanitaire et Développement Social</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #ffffff;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                        <span class="text-blue-900 font-bold text-xl">H</span>
+                    </div>
+                    <h1 class="text-2xl font-bold">Human-DAS</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="nav-link">Accueil</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#apropos" class="nav-link">À propos</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="md:hidden text-white focus:outline-none" id="menu-toggle">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-blue-900" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#accueil" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-blue-800">Accueil</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-blue-800">Services</a>
+                <a href="#apropos" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-blue-800">À propos</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-blue-800">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Humanitarian Action et Social Development Services</h2>
+                <p class="text-xl mb-8">Expertise en consultation, études et recherches pour le développement social et l'action humanitaire au Mali.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">Nous contacter</a>
+                    <a href="#services" class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-900 transition duration-300">Nos services</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-64 h-64 bg-blue-800 rounded-full flex items-center justify-center animate-float">
+                    <div class="text-center p-6">
+                        <i class="fas fa-hands-helping text-6xl text-white mb-4"></i>
+                        <p class="text-white font-semibold">Human-DAS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Nos Services Professionnels</h2>
+                <div class="w-20 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600">Human-DAS offre des services spécialisés dans trois domaines clés pour soutenir le développement social et l'action humanitaire.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-search text-blue-900 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Études & Recherches</h3>
+                    <p class="text-gray-600 mb-4">Analyses approfondies et études de terrain pour éclairer les décisions en matière de développement social et d'action humanitaire.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Études d'impact social
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Recherches qualitatives
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Évaluations de programmes
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-handshake text-blue-900 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Prestations de Services</h3>
+                    <p class="text-gray-600 mb-4">Solutions sur mesure pour les organisations humanitaires et de développement, adaptées aux besoins spécifiques du Mali.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Conseil stratégique
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Formation professionnelle
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Assistance technique
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-md service-card transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-store text-blue-900 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Commerce Général</h3>
+                    <p class="text-gray-600 mb-4">Approvisionnement et distribution de biens essentiels pour soutenir les initiatives humanitaires et de développement.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Fournitures humanitaires
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Matériel de développement
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-900 mr-2"></i>
+                            Solutions logistiques
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl font-bold mb-6">À propos de Human-DAS</h2>
+                    <div class="w-20 h-1 bg-blue-900 mb-6"></div>
+                    <p class="text-gray-600 mb-6">
+                        Fondée et dirigée par un CEO expérimenté, Human-DAS est une entreprise individuelle de consultation basée à Bamako, Klaban Coura ACI, Mali. Nous nous engageons à fournir des services de haute qualité dans les domaines de l'action humanitaire et du développement social.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Notre approche combine expertise locale et standards internationaux pour offrir des solutions adaptées au contexte malien et à la région.
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-900">
+                        <p class="italic text-gray-700">
+                            "Notre mission est de contribuer au développement social durable et à l'efficacité de l'action humanitaire à travers des services professionnels et des recherches rigoureuses."
+                        </p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-6">Nos Valeurs</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-star text-blue-900"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Intégrité</h4>
+                                <p class="text-gray-600">Nous maintenons les plus hauts standards éthiques dans toutes nos activités et relations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-users text-blue-900"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Engagement Communautaire</h4>
+                                <p class="text-gray-600">Nous plaçons les besoins des communautés au cœur de notre travail.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-lightbulb text-blue-900"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Innovation</h4>
+                                <p class="text-gray-600">Nous recherchons constamment des solutions créatives aux défis du développement.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Contactez Human-DAS</h2>
+                <div class="w-20 h-1 bg-blue-900 mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600">Pour toute demande d'information ou de service, n'hésitez pas à nous contacter.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="md:w-1/2 p-10 bg-blue-900 text-white">
+                    <h3 class="text-2xl font-bold mb-6">Nos Coordonnées</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-semibold">Adresse</h4>
+                                <p>Klaban Coura ACI, Bamako, Mali</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p>contact@human-das.ml</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-semibold">Téléphone</h4>
+                                <p>+223 XX XX XX XX</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h3 class="text-xl font-bold mb-4">Heures d'ouverture</h3>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span>Lundi - Vendredi</span>
+                                <span>8h00 - 17h00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Samedi</span>
+                                <span>9h00 - 13h00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Dimanche</span>
+                                <span>Fermé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 p-10">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">Envoyez-nous un message</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">Nom complet</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-900 focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-900 focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-gray-700 mb-2">Sujet</label>
+                            <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-900 focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-900 focus:border-transparent" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition duration-300">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                            <span class="text-blue-900 font-bold text-xl">H</span>
+                        </div>
+                        <h2 class="text-xl font-bold">Human-DAS</h2>
+                    </div>
+                    <p class="max-w-xs">Action Humanitaire et Développement Social Services - Consultation, études et commerce général.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Navigation</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#accueil" class="hover:underline">Accueil</a></li>
+                            <li><a href="#services" class="hover:underline">Services</a></li>
+                            <li><a href="#apropos" class="hover:underline">À propos</a></li>
+                            <li><a href="#contact" class="hover:underline">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Services</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="hover:underline">Études & Recherches</a></li>
+                            <li><a href="#services" class="hover:underline">Prestations de Services</a></li>
+                            <li><a href="#services" class="hover:underline">Commerce Général</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Social</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-white hover:text-blue-900 transition duration-300">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-white hover:text-blue-900 transition duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center hover:bg-white hover:text-blue-900 transition duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2023 Human-DAS. Tous droits réservés.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:underline">Politique de confidentialité</a>
+                    <a href="#" class="hover:underline">Conditions d'utilisation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send the data to a server
+            // For this example, we'll just show an alert
+            alert(`Merci pour votre message, ${name}! Nous vous contacterons bientôt à l'adresse ${email}.`);
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=Ladji84/my-enterprise-website" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
+</html>
